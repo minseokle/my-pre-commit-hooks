@@ -1,0 +1,14 @@
+- id: clang-format-core
+  name: clang-format (Core)
+  entry: python3 hooks/run_clang_format.py
+  language: system
+  files: ^(Core/(Inc|Src)/.*\.(c|h)|src/.*\.(c|h))$
+  pass_filenames: true
+
+- id: cmake-debug-build
+  name: cmake Debug build
+  entry: python3 hooks/check_debug_build.py
+  language: system
+  files: ^(Core/|Drivers/|cmake/|src/|CMakeLists\.txt|CMakePresets\.json|STM32F446XX_FLASH\.ld|startup_stm32f446xx\.s)$
+  always_run: true
+  pass_filenames: false
