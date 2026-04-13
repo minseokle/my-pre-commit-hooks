@@ -12,7 +12,7 @@ Shared `pre-commit` hooks for STM32/CMake projects.
 ```yaml
 repos:
   - repo: git@github.com:minseokle/my-pre-commit-hooks.git
-    rev: v0.1.1
+    rev: v0.1.2
     hooks:
       - id: clang-format-core
       - id: cmake-debug-build
