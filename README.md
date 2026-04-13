@@ -11,8 +11,8 @@ Shared `pre-commit` hooks for STM32/CMake projects.
 
 ```yaml
 repos:
-  - repo: file:///home/hwroom/hook-repo.git
-    rev: v0.1.0
+  - repo: git@github.com:minseokle/my-pre-commit-hooks.git
+    rev: v0.1.1
     hooks:
       - id: clang-format-core
       - id: cmake-debug-build
