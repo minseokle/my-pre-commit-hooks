@@ -12,3 +12,10 @@
   files: ^(Core/|Drivers/|cmake/|src/|CMakeLists\.txt|CMakePresets\.json|STM32F446XX_FLASH\.ld|startup_stm32f446xx\.s)$
   always_run: true
   pass_filenames: false
+
+- id: host-unit-tests
+  name: host unit tests
+  entry: hooks/run_host_unit_tests.py
+  language: script
+  files: ^(tests/|tools/run-host-tests\.sh|\.pre-commit-config\.yaml)$
+  pass_filenames: false
